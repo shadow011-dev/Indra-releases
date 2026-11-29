@@ -1,102 +1,141 @@
 <div align="center">
 
+<img src="screenshots/icon.png" alt="Indra app icon" width="120">
+
 # Indra
 
-### Not a regular notch app.
+### Make the notch worth looking at.
 
-Turn your Mac's notch into a live hub for music, calendar, weather, files, WhatsApp and more.
-
-<br>
-
-[![Latest release](https://img.shields.io/github/v/release/shadow011-dev/Indra-releases?style=for-the-badge&color=E5484D&label=latest)](https://github.com/shadow011-dev/Indra-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/shadow011-dev/Indra-releases/total?style=for-the-badge&color=3B82F6)](https://github.com/shadow011-dev/Indra-releases/releases)
-![Platform](https://img.shields.io/badge/platform-macOS-111111?style=for-the-badge&logo=apple&logoColor=white)
-
-<br>
-
-[![Download Indra for macOS](https://img.shields.io/badge/%E2%AC%87%20%20Download%20Indra%20for%20macOS-E5484D?style=for-the-badge&logoColor=white)](https://github.com/shadow011-dev/Indra-releases/releases/latest)
-
-<sub>Requires macOS MIN_MACOS or later</sub>
+![macOS](https://img.shields.io/badge/macOS-15%2B-2F6FBF?style=flat)
+![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-supported-4C9F38?style=flat)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-native-E8742B?style=flat)
+![Status](https://img.shields.io/badge/status-in%20development-777777?style=flat)
+[![Latest release](https://img.shields.io/github/v/release/shadow011-dev/Indra-releases?style=flat&label=latest&color=E5484D)](https://github.com/shadow011-dev/Indra-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/shadow011-dev/Indra-releases/total?style=flat&color=3B82F6)](https://github.com/shadow011-dev/Indra-releases/releases)
 
 <br>
 
-<img src="screenshots/01-now-playing.png" alt="Indra expanded in the notch showing now playing and calendar" width="100%">
+[![Download Indra for macOS](https://img.shields.io/badge/%E2%AC%87%20%20Download%20Indra%20for%20macOS-E5484D?style=for-the-badge)](https://github.com/shadow011-dev/Indra-releases/releases/latest)
+
+<br>
+
+[Features](#features) · [Screenshots](#screenshots) · [Install](#installation) · [Permissions](#permissions) · [Roadmap](#roadmap)
+
+<br>
+
+<img src="screenshots/01-now-playing.png" alt="Indra expanded in the notch, showing now playing and the calendar" width="100%">
 
 </div>
 
 <br>
 
-## What it does
+> [!TIP]
+> **Surprise for you:** on the lock screen, click the album photo on the widget while a song is playing.
 
-Indra lives in your notch. Hover over it and it expands into a compact dashboard; the rest of the time it stays out of the way and surfaces what matters as it happens.
+Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bluetooth devices, calendar, to-dos and a file tray all live there, with trackpad haptics and smooth animations. It also replaces the macOS volume and brightness pop-ups, and adds a lock screen player and Face Lock.
 
-- **Now Playing:** album art, progress and playback controls, with an optional vinyl-record style.
-- **Calendar:** a week strip and a full month view with today's agenda.
-- **Weather:** current conditions, high and low, UV, wind and an hourly forecast.
-- **Reminders:** add and tick off tasks straight from the notch.
-- **Files Tray:** drop files onto the notch, then send them with AirDrop or Blip.
-- **WhatsApp:** message previews and incoming call alerts with answer and decline buttons.
-- **System overlays:** volume and brightness, battery, and Bluetooth pop-ups with 3D renders of your AirPods and other devices.
-- **And more:** Lock Screen and Face Lock features, external monitor support, haptic feedback, launch at login, and liquid glass or translucent backgrounds.
+## Features
 
-<br>
+| Feature | What you get |
+| :-- | :-- |
+| 🎵 **Now playing** | Apple Music, Spotify and YouTube in browsers, with album art, a visualizer, controls and synced lyrics |
+| 🔒 **Lock screen player** | Music, lyrics and clock styles on the lock screen |
+| 🔋 **Battery** | A charging animation in the notch, at the percentage you choose |
+| 🎧 **Bluetooth devices** | An animated card with 3D renders when earbuds, headphones, a Magic Keyboard or Magic Mouse connect |
+| 📅 **Calendar and to-dos** | Upcoming events and reminders in the notch, where you can add and finish tasks |
+| 📁 **File tray** | Drop files on the notch to hold them, then drag them out where you need them |
+| 📋 **Clipboard and weather** | Clipboard history and the weather, one swipe away |
+| 📷 **Mirror** | A quick camera preview from the notch |
+| 🙂 **Face Lock** | Lock an app until your face, fingerprint or password unlocks it |
+| 🔊 **HUD replacement** | Volume and brightness shown in the notch instead of the macOS pop-up |
+| 👆 **Haptics** | Feedback through the trackpad |
 
 ## Screenshots
 
 <table>
   <tr>
-    <td width="50%"><img src="screenshots/02-vinyl.png" alt="Vinyl-style now playing" width="100%"><br><sub><b>Vinyl mode</b> for your now playing</sub></td>
+    <td width="50%"><img src="screenshots/02-vinyl.png" alt="Vinyl-style now playing" width="100%"><br><sub><b>Now playing</b> in vinyl style</sub></td>
     <td width="50%"><img src="screenshots/03-calendar.png" alt="Month calendar" width="100%"><br><sub><b>Calendar</b> at a glance</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/04-weather.png" alt="Weather with hourly forecast" width="100%"><br><sub><b>Weather</b> with an hourly forecast</sub></td>
-    <td width="50%"><img src="screenshots/05-files-tray.png" alt="Files tray with AirDrop" width="100%"><br><sub><b>Files Tray</b> with AirDrop and Blip</sub></td>
+    <td width="50%"><img src="screenshots/04-weather.png" alt="Weather with an hourly forecast" width="100%"><br><sub><b>Weather</b> with an hourly forecast</sub></td>
+    <td width="50%"><img src="screenshots/05-files-tray.png" alt="File tray" width="100%"><br><sub><b>File tray</b> to hold files and send them on</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/06-whatsapp-message.png" alt="WhatsApp message notification" width="100%"><br><sub><b>WhatsApp</b> message previews</sub></td>
-    <td width="50%"><img src="screenshots/07-whatsapp-call.png" alt="WhatsApp incoming call" width="100%"><br><sub><b>WhatsApp</b> call alerts</sub></td>
+    <td width="50%"><img src="screenshots/06-reminders.png" alt="Reminders" width="100%"><br><sub><b>Reminders</b> you can add and finish in place</sub></td>
+    <td width="50%"><img src="screenshots/07-face-lock.png" alt="Face Lock" width="100%"><br><sub><b>Face Lock</b> for the apps you choose</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/08-bluetooth.png" alt="Bluetooth settings with AirPods animation" width="100%"><br><sub><b>Bluetooth</b> pop-ups with 3D device renders</sub></td>
+    <td width="50%"><img src="screenshots/08-bluetooth.png" alt="Bluetooth settings with 3D device renders" width="100%"><br><sub><b>Bluetooth</b> cards with 3D renders</sub></td>
     <td width="50%"><img src="screenshots/09-settings.png" alt="Indra settings window" width="100%"><br><sub><b>Settings</b> to tune everything</sub></td>
   </tr>
 </table>
 
-<br>
+### Coming soon: WhatsApp
 
-## Install
+A preview of WhatsApp messages and calls in the notch. It's still in development (see the [roadmap](#roadmap)).
 
-1. Download the latest `.zip` from the [**Releases page**](https://github.com/shadow011-dev/Indra-releases/releases/latest).
-2. Unzip it and drag **Indra.app** into your **Applications** folder.
-3. Open it. macOS will show a warning the first time (see below).
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/10-whatsapp-message.png" alt="WhatsApp message preview" width="100%"><br><sub><b>Messages</b> at a glance</sub></td>
+    <td width="50%"><img src="screenshots/11-whatsapp-call.png" alt="WhatsApp incoming call" width="100%"><br><sub><b>Calls</b> you can answer from the notch</sub></td>
+  </tr>
+</table>
 
-### First launch
+## Installation
 
-Indra isn't notarized by Apple yet, so macOS blocks it the first time you open it. This is a one-time step:
+**System requirements**
 
-1. Try to open Indra. When macOS says it can't be verified, click **Done**.
-2. Open **System Settings → Privacy & Security**.
-3. Scroll to the **Security** section and click **Open Anyway** next to Indra, then confirm.
+- macOS 15 Sequoia or later
+- A Mac with a notch display
 
-On macOS 14 and earlier you can instead right-click **Indra.app** and choose **Open**.
+**Steps**
 
-Prefer Terminal? This does the same thing:
+1. Open the [Releases](https://github.com/shadow011-dev/Indra-releases/releases/latest) page and download the latest `.zip`.
+2. Unzip it and move **Indra** to your `/Applications` folder.
+
+> [!IMPORTANT]
+> Indra isn't signed with a paid Apple Developer account yet, so macOS warns that it is from an unidentified developer the first time you open it. This is expected, and you only need to do the step below once.
+
+### Recommended: Terminal (always works)
+
+After moving Indra to your Applications folder, run:
 
 ```bash
-xattr -dr com.apple.quarantine /Applications/Indra.app
+xattr -dr com.apple.quarantine "/Applications/Indra.app"
 ```
 
-Indra asks for the macOS permissions each widget needs (for example Calendar or Reminders) the first time you turn it on.
+Then open the app normally.
 
-<br>
+### Alternative: System Settings
 
-## Requirements
+> [!NOTE]
+> This doesn't work for every user. If it doesn't, use the Terminal method above.
 
-- macOS MIN_MACOS or later
-- A Mac with a notch for the full experience. Indra also supports external monitors, which you can switch on in Settings.
+1. Try to open the app. You'll see a security warning.
+2. Click **OK** to dismiss it.
+3. Open **System Settings > Privacy & Security**.
+4. Scroll to the bottom and click **Open Anyway** next to the Indra warning.
+5. Confirm if prompted.
 
-<br>
+## Permissions
+
+Indra asks for access only when a feature needs it.
+
+## Roadmap
+
+- [ ] Bug fixes
+- [ ] WhatsApp integration (calls and messages)
+- [ ] External monitor notch improvements
 
 ## License
 
-See [LICENSE](LICENSE) for usage terms and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for open-source credits.
+See [LICENSE](LICENSE) for the terms that apply to the downloads, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for open-source credits.
+
+<br>
+
+<div align="center">
+
+Made with care by [@shadow011-dev](https://github.com/shadow011-dev)
+
+</div>
