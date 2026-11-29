@@ -16,7 +16,7 @@ Turn your Mac's notch into a live hub for music, calendar, weather, files, Whats
 
 [![Download Indra for macOS](https://img.shields.io/badge/%E2%AC%87%20%20Download%20Indra%20for%20macOS-E5484D?style=for-the-badge&logoColor=white)](https://github.com/shadow011-dev/Indra-releases/releases/latest)
 
-<sub>Requires macOS 15.0 or later</sub>
+<sub>Requires macOS MIN_MACOS or later</sub>
 
 <br>
 
@@ -92,7 +92,7 @@ Indra asks for the macOS permissions each widget needs (for example Calendar or 
 
 ## Requirements
 
-- macOS 15.0 or later
+- macOS MIN_MACOS or later
 - A Mac with a notch for the full experience. Indra also supports external monitors, which you can switch on in Settings.
 
 <br>
