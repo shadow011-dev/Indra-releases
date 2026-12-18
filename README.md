@@ -55,18 +55,31 @@ Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bl
 
 ### Music and lyrics
 
+<p align="center"><img src="screenshots/02-vinyl.png" alt="Vinyl-style now playing" width="100%"><br><sub><b>Now playing</b> in vinyl style</sub></p>
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/02-vinyl.png" alt="Vinyl-style now playing" width="100%"><br><sub><b>Now playing</b> in vinyl style</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/12-vinyl-window.png" alt="Vinyl in a floating window" width="100%"><br><sub><b>Vinyl window</b>: hold the open record to pop it out</sub></td>
+    <td width="50%" valign="top">
+      <img src="screenshots/22-vinyl-lyrics.png" alt="Vinyl with the lyrics box under the notch" width="100%"><br><sub><b>Vinyl</b> with the lyrics box below</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/10-lyrics-box.png" alt="Lyrics under the open notch" width="100%"><br><sub><b>Lyrics</b> right under the notch</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/10-lyrics-box.png" alt="Lyrics under the open notch" width="100%"><br><sub><b>Lyrics</b> right under the notch</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/11-lyrics-window.png" alt="Lyrics in a floating window" width="100%"><br><sub><b>Lyrics window</b> over a blurred album cover</sub></td>
+    <td width="50%" valign="top">
+      <img src="screenshots/11-lyrics-window.png" alt="Lyrics in a floating window" width="100%"><br><sub><b>Lyrics window</b> over a blurred cover</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/12-vinyl-window.png" alt="Vinyl in a floating window" width="100%"><br><sub><b>Vinyl window</b>: hold the open record</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/13-vinyl-tall.png" alt="Tall vinyl window" width="100%"><br><sub><b>Tall vinyl</b> window with the controls</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/14-sound-output.png" alt="Sound output list" width="100%"><br><sub><b>Sound output</b> picked from the notch</sub></td>
+    <td width="31%" valign="top">
+      <img src="screenshots/13-vinyl-tall.png" alt="Tall vinyl window" width="100%"><br><sub><b>Tall vinyl</b> window</sub>
+    </td>
+    <td width="69%" valign="top">
+      <img src="screenshots/14-sound-output.png" alt="Sound output list" width="100%"><br><sub><b>Sound output</b> picked from the notch</sub>
+    </td>
   </tr>
 </table>
 
@@ -74,16 +87,28 @@ Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bl
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/03-calendar.png" alt="Month calendar" width="100%"><br><sub><b>Calendar</b> at a glance</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/04-weather.png" alt="Weather with an hourly forecast" width="100%"><br><sub><b>Weather</b> with an hourly forecast</sub></td>
+    <td width="44%" valign="top">
+      <img src="screenshots/03-calendar.png" alt="Month calendar" width="100%"><br><sub><b>Calendar</b> at a glance</sub>
+    </td>
+    <td width="56%" valign="top">
+      <img src="screenshots/04-weather.png" alt="Weather with an hourly forecast" width="100%"><br><sub><b>Weather</b> with an hourly forecast</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/05-files-tray.png" alt="File tray" width="100%"><br><sub><b>File tray</b> to hold files and send them on</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/06-reminders.png" alt="Reminders" width="100%"><br><sub><b>Reminders</b> you can add and finish in place</sub></td>
+    <td width="55%" valign="top">
+      <img src="screenshots/05-files-tray.png" alt="File tray" width="100%"><br><sub><b>File tray</b> to hold and send files</sub>
+    </td>
+    <td width="45%" valign="top">
+      <img src="screenshots/06-reminders.png" alt="Reminders" width="100%"><br><sub><b>Reminders</b> you can finish in place</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/15-clipboard.png" alt="Clipboard history" width="100%"><br><sub><b>Clipboard</b> history for text, images and links</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/16-timer.png" alt="Timer" width="100%"><br><sub><b>Timer</b> you set by sliding the ruler</sub></td>
+    <td width="50%" valign="top">
+      <img src="screenshots/15-clipboard.png" alt="Clipboard history" width="100%"><br><sub><b>Clipboard</b> history</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/16-timer.png" alt="Timer" width="100%"><br><sub><b>Timer</b> you slide to set</sub>
+    </td>
   </tr>
 </table>
 
@@ -91,11 +116,13 @@ Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bl
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/19-whatsapp-call.png" alt="WhatsApp incoming call" width="100%"><br><sub><b>Calls</b> you can answer from the notch</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/20-whatsapp-message.png" alt="WhatsApp message" width="100%"><br><sub><b>Messages</b> at a glance</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center" colspan="2"><img src="screenshots/21-imessage-reply.png" alt="iMessage reply with a photo preview" width="50%"><br><sub><b>Reply</b> to a message and preview its photo, right in the notch</sub></td>
+    <td width="35%" valign="top">
+      <img src="screenshots/21-imessage-reply.png" alt="iMessage reply with a photo preview" width="100%"><br><sub><b>Reply</b> and preview a photo in the notch</sub>
+    </td>
+    <td width="65%" valign="top">
+      <img src="screenshots/19-whatsapp-call.png" alt="WhatsApp incoming call" width="100%"><br><sub><b>Calls</b> you can answer from the notch</sub><br>
+      <img src="screenshots/20-whatsapp-message.png" alt="WhatsApp message" width="100%"><br><sub><b>Messages</b> at a glance</sub>
+    </td>
   </tr>
 </table>
 
@@ -103,15 +130,21 @@ Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bl
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/07-face-lock.png" alt="Face Lock" width="100%"><br><sub><b>Face Lock</b> for the apps you choose</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/09-settings.png" alt="Indra settings window" width="100%"><br><sub><b>Settings</b> to tune everything</sub></td>
+    <td width="53%" valign="top">
+      <img src="screenshots/09-settings.png" alt="Indra settings window" width="100%"><br><sub><b>Settings</b> to tune everything</sub>
+    </td>
+    <td width="47%" valign="top">
+      <img src="screenshots/08-bluetooth.png" alt="Bluetooth settings with 3D device renders" width="100%"><br><sub><b>Bluetooth</b> and audio device animations</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="screenshots/08-bluetooth.png" alt="Bluetooth settings with 3D device renders" width="100%"><br><sub><b>Bluetooth</b> cards with 3D renders</sub></td>
-    <td width="50%" valign="top"><img src="screenshots/18-audio-animation.png" alt="Audio animation and other device renders" width="100%"><br><sub><b>Device animations</b> for audio gear and other devices</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center" colspan="2"><img src="screenshots/17-multi-activities.png" alt="Multi Activities settings preview" width="50%"><br><sub><b>Multi Activities</b>: what the closed notch shows when several things are live</sub></td>
+    <td width="41%" valign="top">
+      <img src="screenshots/23-right-button.png" alt="Player button settings" width="100%"><br><sub><b>Player</b> buttons and visualizer</sub>
+    </td>
+    <td width="59%" valign="top">
+      <img src="screenshots/17-multi-activities.png" alt="Multi Activities settings preview" width="100%"><br><sub><b>Multi Activities</b> in the closed notch</sub><br>
+      <img src="screenshots/07-face-lock.png" alt="Face Lock" width="100%"><br><sub><b>Face Lock</b> for the apps you choose</sub>
+    </td>
   </tr>
 </table>
 
