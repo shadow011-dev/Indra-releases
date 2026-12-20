@@ -194,6 +194,18 @@ Indra asks for access only when a feature needs it.
 - [x] WhatsApp integration (calls and messages)
 - [ ] External monitor notch improvements
 
+<!-- indra-notices:readme -->
+## Privacy, security and disclaimers
+
+- **Local-first.** No account, no server, no analytics. What Indra sends to third parties, and why, is listed in [PRIVACY.md](PRIVACY.md).
+- **Face Lock** is optional and off until you enrol. Face data and your Mac password stay on your Mac. They are encrypted, but the key sits in a private file on the same Mac (not the Keychain), so treat Face Lock as a convenience, not as strong security. See [SECURITY.md](SECURITY.md).
+- **Builds are not notarised.** Only download Indra from this repository.
+- **WhatsApp** support uses an unofficial library. Indra is not affiliated with WhatsApp or Meta, and using it may break WhatsApp's terms and put your account at risk.
+- **Not affiliated** with Apple, Spotify, Google/YouTube or any other company named in the app.
+- **Non-commercial.** Face Lock uses an InsightFace model that is licensed for non-commercial research only, so Indra is free for personal use only (see [LICENSE](LICENSE)).
+- **Credits.** Open-source code and models used in Indra, including the color picker from [YummyOrange](https://github.com/furqan4545/yummyorange) (based on [nocamera](https://github.com/os6/nocamera)), are credited with their licenses in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **No warranty.** Indra is provided "as is" (see LICENSE). Back up your data and use it at your own risk.
+
 ## License
 
 See [LICENSE](LICENSE) for the terms that apply to the downloads, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for open-source credits.
