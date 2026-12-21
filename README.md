@@ -79,6 +79,8 @@ Indra turns the notch into a live, interactive space. Music, lyrics, battery, Bl
     </td>
     <td width="69%" valign="top">
       <img src="screenshots/14-sound-output.png" alt="Sound output list" width="100%"><br><sub><b>Sound output</b> picked from the notch</sub>
+      <br><br>
+      <img src="screenshots/24-scan-color.png" alt="Scan color card in the notch" width="100%"><br><sub><b>Scan color</b>: hold an object to the screen and read its color, the camera stays off</sub>
     </td>
   </tr>
 </table>
